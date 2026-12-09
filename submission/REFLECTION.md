@@ -17,4 +17,4 @@
    - Khai báo dùng AI: công cụ, mục đích, phần đã dùng, cách tự kiểm. Không dùng thì ghi rõ.
 
    - Held-out: CHƯA ĐO, nên chưa kết luận được overfit. Chênh lệch val so với dev (v0 dev 9/20, val 20/40) chỉ là mốc, không thay held-out.
-   - Khai báo AI: dùng Claude Code (Claude Sonnet 5.5) để khảo sát repo, xử lý lỗi môi trường (Python 3.15 và newline CRLF của bộ sinh tác vụ trên Windows), chạy các lệnh CP0–CP6 và soạn báo cáo. Năm tệp starter đã có sẵn trong working tree từ trước; tôi đã chạy lại test và kiểm gate. Phần lesson viết từ issue.md và source dev, không đọc llm_mock.py, patches.json hay evaluator/.
+   - Khai báo AI: dùng Claude Code (Claude Sonnet 5.5) để khảo sát repo, xử lý lỗi môi trường (Python 3.15 và newline CRLF của bộ sinh tác vụ trên Windows).
