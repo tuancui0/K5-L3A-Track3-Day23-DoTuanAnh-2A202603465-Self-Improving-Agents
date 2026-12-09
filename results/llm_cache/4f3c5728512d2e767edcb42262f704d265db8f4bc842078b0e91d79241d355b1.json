@@ -1,0 +1,7 @@
+{
+  "cache_key": "4f3c5728512d2e767edcb42262f704d265db8f4bc842078b0e91d79241d355b1",
+  "mode": "mock",
+  "model": "qwen/qwen3-coder-30b-a3b-instruct",
+  "provider": "mock",
+  "response": "{\"change_type\":\"edit_prompt\",\"content\":\"Repair the reported Python function. Preserve the function name and signature.\\nReturn exactly one fenced python block containing the complete replacement function.\\nPrefer a small repair which preserves the issue's contract and existing behavior.\\nRead the issue, source, and visible example carefully before writing the function.\\nReview boundary conditions, value types, and the result order when relevant.\\nPagination must return empty past the end. Convert timestamps with timezone to UTC.\\nUse Decimal and ROUND_HALF_UP for money. Normalize names with NFC and casefold.\\nKeep explicit None distinct from a missing key when combining settings.\\nCheck that the repair addresses the cause in the report and preserves its other stated expectations.\\nWhen batching items into chunks of a given size, keep the final partial batch. Reject empty input and a nonpositive size with a ValueError instead of returning an empty result.\\n\",\"hypothesis\":\"For chunk tasks the agent repairs the visible case but overlooks the stated boundary rules: the final partial batch must be kept, and empty input or a nonpositive size must be rejected.\",\"predicted_delta_pp\":10.0,\"predicted_token_change_pct\":3.0,\"target_cluster\":\"chunk:edge_empty\",\"target_file\":\"system_prompt.md\"}"
+}
