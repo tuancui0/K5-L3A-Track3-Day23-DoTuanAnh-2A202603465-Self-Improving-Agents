@@ -1,0 +1,11 @@
+{
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "For chunk tasks the agent repairs the visible case but overlooks the stated boundary rules: the final partial batch must be kept, and empty input or a nonpositive size must be rejected.",
+  "lesson": "When batching items into chunks of a given size, keep the final partial batch. Reject empty input and a nonpositive size with a ValueError instead of returning an empty result.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0"
+  ],
+  "predicted_delta_pp": 10.0,
+  "predicted_token_change_pct": 3.0
+}
